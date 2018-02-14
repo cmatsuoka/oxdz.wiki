@@ -1,0 +1,33 @@
+== Supported formats ==
+
+{|
+!Format !! Tracker !! Player ID !! Based on
+|-
+|rowspan="2"|M.K. (4 channel MOD)
+|Protracker
+|<code>pt2</code>
+|Protracker V2.1A replayer by Peter "CRAYON" Hanning + 2.3D fixes
+|-
+|Noisetracker
+|<code>nt11</code>
+|NoiseReplayV1.1 replayer code by Pex Tufvesson/Anders Berkeman (Mahoney & Kaktus)
+|-
+|rowspan="2"|15-instrument module
+|Soundtracker
+|<code>dst2</code>
+|D.O.C SoundTracker V2.0 replayer by Michael Kleps (Unknown of D.O.C)
+|-
+|Ultimate Soundtracker
+|<code>ust</code>
+|Ultimate Soundtracker V27 replayer by Karsten Obarski
+|-
+|STM
+|Scream Tracker 2
+|<code>st2</code>
+|st2play by Sergei "x0r" Kolzun
+|-
+|S3M
+|Scream Tracker 3
+|<code>st3</code>
+|st3play 0.78 by Olav "8bitbubsy" Sørensen
+|}
