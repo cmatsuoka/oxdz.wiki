@@ -20,4 +20,14 @@
 |Ultimate Soundtracker
 |<code>ust</code>
 |Ultimate Soundtracker V27 replayer by Karsten Obarski
+|-
+|STM
+|Scream Tracker 2
+|<code>st2</code>
+|st2play by Sergei "x0r" Kolzun
+|-
+|S3M
+|Scream Tracker 3
+|<code>st3</code>
+|st3play 0.78 by Olav "8bitbubsy" Sørensen
 |}
