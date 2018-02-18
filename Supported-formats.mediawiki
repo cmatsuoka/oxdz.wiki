@@ -35,4 +35,4 @@
 |st3play 0.78 by Olav "8bitbubsy" Sørensen
 |}
 
-'''Note:''' Certain non-S3M modules created using Scream Tracker 3 only play correctly using the Scream Tracker 3 replayer (e.g. [https://modarchive.org/index.php?request=view_by_moduleid&query=171453 Purple Motion's Sundance.mod]).
+'''Note:''' Certain modules created using third party trackers only play correctly using the original tracker's replayer (e.g. [https://modarchive.org/index.php?request=view_by_moduleid&query=171453 Purple Motion's Sundance.mod] is a 4 channel MOD player that only plays correctly using the Scream Tracker 3 replayer).
