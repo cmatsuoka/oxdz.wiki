@@ -2,7 +2,7 @@
 {|
 !Format !! Tracker !! Player ID !! Based on
 |-
-|rowspan="2"|M.K. (4 channel MOD)
+|rowspan="3"|M.K. (4 channel MOD)
 |Protracker
 |<code>pt2</code>
 |Protracker V2.1A replayer by Peter "CRAYON" Hanning + 2.3D fixes
@@ -10,6 +10,10 @@
 |Noisetracker
 |<code>nt11</code>
 |NoiseReplayV1.1 replayer code by Pex Tufvesson/Anders Berkeman (Mahoney & Kaktus)
+|-
+|Scream Tracker 3
+|<code>st3</code>
+|st3play 0.78 by Olav "8bitbubsy" Sørensen
 |-
 |rowspan="2"|15-instrument module
 |Soundtracker
@@ -30,3 +34,5 @@
 |<code>st3</code>
 |st3play 0.78 by Olav "8bitbubsy" Sørensen
 |}
+
+'''Note:''' Certain non-S3M modules created using Scream Tracker 3 only play correctly using the Scream Tracker 3 replayer (e.g. [https://modarchive.org/index.php?request=view_by_moduleid&query=171453 Purple Motion's Sundance.mod]).
