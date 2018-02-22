@@ -27,7 +27,7 @@
 |His Master's Noise
 |"Smaksak" Noisetracker
 |<code>hmn</code>
-|Musicdisktrackerreplay by Mahoney, December 1990
+|Musicdisktrackerreplay by Pex "Mahoney" Tufvesson
 |-
 |STM
 |Scream Tracker 2
