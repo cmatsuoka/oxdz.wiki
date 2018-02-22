@@ -24,6 +24,11 @@
 |<code>ust</code>
 |Ultimate Soundtracker V27 replayer by Karsten Obarski
 |-
+|His Master's Noise
+|"Smaksak" Noisetracker
+|<code>hmn</code>
+|Musicdisktrackerreplay by Mahoney, December 1990
+|-
 |STM
 |Scream Tracker 2
 |<code>st2</code>
