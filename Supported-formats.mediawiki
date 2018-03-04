@@ -15,7 +15,7 @@
 |<code>st3</code>
 |st3play 0.78 by Olav "8bitbubsy" Sørensen
 |-
-|6CHN, 8CHN
+|xCHN (6 or 8 channel MOD)
 |FastTracker
 |<code>ft1</code>
 |FastTracker 1.01 by Fredrik Huss (WIP)
