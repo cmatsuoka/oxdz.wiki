@@ -15,6 +15,11 @@
 |<code>st3</code>
 |st3play 0.78 by Olav "8bitbubsy" Sørensen
 |-
+|6CHN, 8CHN
+|FastTracker
+|<code>ft1</code>
+|FastTracker 1.01 by Fredrik Huss (WIP)
+|-
 |rowspan="2"|15-instrument module
 |Soundtracker
 |<code>dst2</code>
@@ -40,4 +45,6 @@
 |st3play 0.78 by Olav "8bitbubsy" Sørensen
 |}
 
-'''Note:''' Certain modules created using third party trackers only play correctly using the original tracker's replayer (e.g. [https://modarchive.org/index.php?request=view_by_moduleid&query=171453 Purple Motion's Sundance.mod] is a 4 channel MOD player that only plays correctly using the Scream Tracker 3 replayer).
+'''Notes:'''
+* Certain modules created using third party trackers only play correctly using the original tracker's replayer (e.g. [https://modarchive.org/index.php?request=view_by_moduleid&query=171453 Purple Motion's Sundance.mod] is a 4 channel MOD player that only plays correctly using the Scream Tracker 3 replayer).
+* 6CHN/8CHN modules assume FT1 modules with standard octaves. If module has extended octaves, load as xxCH multichannel module.
