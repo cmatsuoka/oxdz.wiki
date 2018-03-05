@@ -17,7 +17,7 @@
 |-
 |xCHN (6 or 8 channel MOD)
 |FastTracker
-|<code>ft1</code>
+|<code>ft</code>
 |FastTracker 1.01 by Fredrik Huss (WIP)
 |-
 |rowspan="2"|15-instrument module
