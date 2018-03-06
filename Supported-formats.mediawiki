@@ -2,7 +2,7 @@
 {|
 !Format !! Tracker !! Player ID !! Based on
 |-
-|rowspan="3"|M.K. (4 channel MOD)
+|rowspan="2"|M.K. (4 channel MOD)
 |Protracker
 |<code>pt2</code>
 |Protracker V2.1A replayer by Peter "CRAYON" Hanning + 2.3D fixes
@@ -11,14 +11,10 @@
 |<code>nt11</code>
 |NoiseReplayV1.1 replayer code by Pex Tufvesson/Anders Berkeman (Mahoney & Kaktus)
 |-
-|Scream Tracker 3
-|<code>st3</code>
-|st3play 0.78 by Olav "8bitbubsy" Sørensen
-|-
 |xCHN (6 or 8 channel MOD)
 |FastTracker
 |<code>ft</code>
-|FastTracker 1.01 by Fredrik Huss (WIP)
+|FastTracker 1.01 by Fredrik Huss (also plays M.K.)
 |-
 |rowspan="2"|15-instrument module
 |Soundtracker
@@ -42,7 +38,7 @@
 |S3M
 |Scream Tracker 3
 |<code>st3</code>
-|st3play 0.78 by Olav "8bitbubsy" Sørensen
+|st3play 0.78 by Olav "8bitbubsy" Sørensen (also plays M.K.)
 |}
 
 '''Notes:'''
