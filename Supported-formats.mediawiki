@@ -39,6 +39,11 @@
 |Scream Tracker 3
 |<code>st3</code>
 |st3play 0.78 by Olav "8bitbubsy" Sørensen (also plays M.K.)
+|-
+|XM
+|Fast Tracker 2
+|<code>ft2</code>
+|ft2play 0.88 by Olav "8bitbubsy" Sørensen (port in progress)
 |}
 
 '''Notes:'''
